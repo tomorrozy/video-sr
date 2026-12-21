@@ -4,6 +4,7 @@ __pycache__/
 # large assets & generated results (not tracked)
 assets/
 out/
+release/
 
 # model weights (download with download_models.sh)
 models/*.pth

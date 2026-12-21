@@ -35,7 +35,16 @@ pip install -r requirements.txt
 bash download_models.sh        # 下载权重到 models/（约 175 MB）
 ```
 
-> 注意：`models/cugan/*.pth` 与 `models/*.pth` 不随仓库提交，需运行上面的脚本获取。
+> 注意：`models/*.pth` 与 `models/cugan/*.pth` 不随仓库提交，已放在 [Release v1.0.0](https://github.com/tomorrozy/video-sr/releases/tag/v1.0.0) 中，`download_models.sh` 会自动从 Release 下载到正确位置；该 Release 另附两个 10 秒成品演示视频。
+
+## 成品演示（Release v1.0.0 附件）
+
+| 文件 | 内容 | 参数 |
+|---|---|---|
+| `demo_anime_cugan_conservative_tta4_480p_to_4k.mp4` | 《Hero》（CC-BY 4.0）44–54s，1146×480 → 4584×1920，含音轨 | `--model cugan_conservative --tile-mode 2 --tta 4` |
+| `demo_liveaction_x4plus_tta4_480p_to_4k.mp4` | 《Tears of Steel》（CC-BY 3.0）300–310s，854×356 → 3416×1424，含音轨 | `--model x4plus --tile 384 --pad 16 --tta 4` |
+
+素材仅作超分效果演示，署名：Hero © Blender Studio；Tears of Steel © Blender Foundation | mango.blender.org。
 
 ## 快速开始
 
