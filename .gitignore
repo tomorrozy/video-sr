@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# large assets & generated results (not tracked)
+assets/
+out/
+
+# model weights (download with download_models.sh)
+models/*.pth
+models/cugan/*.pth

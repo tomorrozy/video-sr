@@ -1,0 +1,5 @@
+numpy
+opencv-python
+# PyTorch 请按显卡环境安装对应 CUDA 版本，例如：
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+torch>=2.0
